@@ -1,0 +1,404 @@
+```html
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Giới thiệu cá nhân</title>
+</head>
+
+<body>
+
+    <!-- =========================================
+         1. TIÊU ĐỀ TRANG
+    ========================================== -->
+
+    <h1>Phạm Ngọc Trí</h1>
+
+    <p>
+        <strong>Xin chào!</strong>
+        Chào mừng bạn đến với trang web giới thiệu cá nhân của tôi.
+    </p>
+
+
+    <!-- =========================================
+         2. THÔNG TIN CÁ NHÂN
+    ========================================== -->
+
+    <h2>Thông tin cá nhân</h2>
+
+    <h3>Giới thiệu bản thân</h3>
+
+    <img
+        src="images/avatar.jpg"
+        alt="Ảnh đại diện"
+        width="200"
+    >
+
+    <p>
+        Mình là <b>Phạm Ngọc Trí</b>, hiện đang là sinh viên.
+        Mình yêu thích <i>công nghệ và lập trình</i>.
+    </p>
+
+    <p>
+        Mình đặc biệt quan tâm đến
+        <u>phát triển phần mềm và trí tuệ nhân tạo</u>.
+    </p>
+
+    <p>
+        <span>Email:</span> dabach100427@gmail.com
+    </p>
+
+    <p>
+        <small>
+            Trang web được xây dựng bằng HTML5.
+        </small>
+    </p>
+
+
+    <!-- =========================================
+         3. SỞ THÍCH
+    ========================================== -->
+
+    <h4>Sở thích</h4>
+
+    <ul>
+        <li>Lập trình</li>
+        <li>Nghe nhạc</li>
+        <li>Chơi game</li>
+        <li>Xem phim</li>
+    </ul>
+
+
+    <!-- =========================================
+         4. KỸ NĂNG
+    ========================================== -->
+
+    <h5>Kỹ năng</h5>
+
+    <ol>
+        <li>HTML cơ bản</li>
+        <li>Lập trình C++</li>
+        <li>Lập trình Python</li>
+        <li>Làm việc nhóm</li>
+    </ol>
+
+
+    <!-- =========================================
+         5. MỤC TIÊU HỌC TẬP
+    ========================================== -->
+
+    <h6>Mục tiêu học tập</h6>
+
+    <p>
+        Mục tiêu của mình là
+        <strong>nâng cao kỹ năng lập trình</strong>,
+        tìm hiểu thêm về AI và xây dựng được những
+        sản phẩm phần mềm có ích.
+    </p>
+
+
+    <!-- =========================================
+         6. WEBSITE YÊU THÍCH
+    ========================================== -->
+
+    <h2>Website yêu thích</h2>
+
+    <a
+        href="https://github.com/"
+        target="_blank"
+    >
+        Truy cập GitHub
+    </a>
+
+
+    <!-- =========================================
+         7. VIDEO
+    ========================================== -->
+
+    <h2>Video minh họa</h2>
+
+    <video width="500" controls>
+        <source
+            src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+            type="video/mp4"
+        >
+
+        Trình duyệt của bạn không hỗ trợ video.
+    </video>
+
+
+    <!-- =========================================
+         8. AUDIO
+    ========================================== -->
+
+    <h2>Audio minh họa</h2>
+
+    <audio controls>
+        <source
+            src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
+            type="audio/mpeg"
+        >
+
+        Trình duyệt của bạn không hỗ trợ audio.
+    </audio>
+
+
+    <!-- =========================================
+         9. CANVAS
+    ========================================== -->
+
+    <h2>Biểu đồ kỹ năng</h2>
+
+    <canvas
+        id="skillCanvas"
+        width="500"
+        height="250"
+        style="border: 1px solid black;"
+    >
+    </canvas>
+
+
+    <!-- =========================================
+         10. THÔNG TIN HỌC TẬP
+    ========================================== -->
+
+    <h2>Thông tin học tập</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Mã môn</th>
+            <th>Tên môn học</th>
+            <th>Số tín chỉ</th>
+        </tr>
+
+        <tr>
+            <td>RIPT1306</td>
+            <td>Lập trình Web</td>
+            <td>3</td>
+        </tr>
+
+        <tr>
+            <td>SKD1111</td>
+            <td>Kỹ năng đổi mới sáng tạo</td>
+            <td>3</td>
+        </tr>
+
+        <tr>
+            <td>INT1358</td>
+            <td>Toán rời rạc 1</td>
+            <td>3</td>
+        </tr>
+
+        <tr>
+            <td>BAS1150</td>
+            <td>Triết học Mác - Lênin</td>
+            <td>3</td>
+        </tr>
+
+        <tr>
+            <td>BAS1158</td>
+            <td>Tiếng Anh Course 2</td>
+            <td>3</td>
+        </tr>
+
+        <tr>
+            <td>INT1332</td>
+            <td>Lập trình hướng đối tượng</td>
+            <td>3</td>
+        </tr>
+
+    </table>
+
+
+    <!-- =========================================
+         11. FORM LIÊN HỆ
+    ========================================== -->
+
+    <h2>Liên hệ với tôi</h2>
+
+    <form>
+
+        <!-- Họ tên -->
+        <label for="fullname">
+            Họ và tên:
+        </label>
+
+        <br>
+
+        <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Nhập họ và tên"
+            required
+        >
+
+        <br><br>
+
+
+        <!-- Email -->
+        <label for="email">
+            Email:
+        </label>
+
+        <br>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@gmail.com"
+            required
+        >
+
+        <br><br>
+
+
+        <!-- Lựa chọn -->
+        <label for="topic">
+            Chủ đề liên hệ:
+        </label>
+
+        <br>
+
+        <select id="topic" name="topic">
+
+            <option value="study">
+                Học tập
+            </option>
+
+            <option value="programming">
+                Lập trình
+            </option>
+
+            <option value="cooperation">
+                Hợp tác
+            </option>
+
+            <option value="other">
+                Khác
+            </option>
+
+        </select>
+
+        <br><br>
+
+
+        <!-- Nội dung -->
+        <label for="message">
+            Nội dung:
+        </label>
+
+        <br>
+
+        <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="40"
+            placeholder="Nhập nội dung liên hệ..."
+        ></textarea>
+
+        <br><br>
+
+
+        <!-- Nút gửi -->
+        <button type="submit">
+            Gửi liên hệ
+        </button>
+
+    </form>
+
+
+    <!-- =========================================
+         12. JAVASCRIPT CHO CANVAS
+    ========================================== -->
+
+    <script>
+
+        const canvas = document.getElementById("skillCanvas");
+
+        const ctx = canvas.getContext("2d");
+
+
+        // Tiêu đề
+        ctx.font = "20px Arial";
+
+        ctx.fillText(
+            "Biểu đồ kỹ năng",
+            20,
+            30
+        );
+
+
+        // HTML
+        ctx.font = "16px Arial";
+
+        ctx.fillText(
+            "HTML",
+            20,
+            70
+        );
+
+        ctx.fillRect(
+            100,
+            55,
+            350,
+            20
+        );
+
+
+        // C++
+        ctx.fillText(
+            "C++",
+            20,
+            115
+        );
+
+        ctx.fillRect(
+            100,
+            100,
+            300,
+            20
+        );
+
+
+        // Python
+        ctx.fillText(
+            "Python",
+            20,
+            160
+        );
+
+        ctx.fillRect(
+            100,
+            145,
+            250,
+            20
+        );
+
+
+        // Làm việc nhóm
+        ctx.fillText(
+            "Teamwork",
+            20,
+            205
+        );
+
+        ctx.fillRect(
+            100,
+            190,
+            400,
+            20
+        );
+
+    </script>
+
+</body>
+
+</html>
+```
